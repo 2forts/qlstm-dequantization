@@ -1,0 +1,5 @@
+Linux-6.18.57-x86_64-with-glibc2.41
+NumPy 2.3.5
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+Single-thread BLAS, 16 angles per batch, 15 paired timings, setup excluded. State and input sizes are not peak RAM.
+Shared CPU environment; other benchmark processes were active. Timings are illustrative, not controlled whole-model training comparisons.

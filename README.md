@@ -1,6 +1,6 @@
 # QLSTM dequantization and interaction-order scaling
 
-Research code and aggregate results accompanying the manuscript *Exact Classical Evaluation and Interaction-Order Scaling of Quantum LSTM Circuits for Molecular Property Prediction* (review draft, not peer reviewed). This is an independent reconstruction of circuit templates in [Zhang et al. (2026)](https://doi.org/10.1140/epjqt/s40507-026-00467-1), not a reproduction of their unavailable implementation or data splits. No quantum hardware was used.
+Research code and aggregate results accompanying the manuscript *Exact Classical Evaluation of Quantum LSTM Circuits for Molecular Property Prediction* (review draft, not peer reviewed). This is an independent reconstruction of circuit templates in [Zhang et al. (2026)](https://doi.org/10.1140/epjqt/s40507-026-00467-1), not a reproduction of their unavailable implementation or data splits. No quantum hardware was used.
 
 ## Main findings
 
@@ -16,7 +16,7 @@ Mean ROC-AUC across five chemical-group folds (64-dimensional gated models):
 | ClinTox | 0.5690 | 0.6712 | 0.6456 | 0.8068 |
 | Tox21 | 0.5909 | 0.6592 | 0.6843 | 0.6989 |
 
-The block-4 model improves on the global ring in four of five datasets; SVM-Tanimoto remains the strongest mean ROC-AUC comparator in all five. Fold SDs are descriptive, and bootstrap intervals are conditional on fitted models. ClinTox and Tox21 are additional benchmarks with overlapping chemical structures; this is not prospective clinical validation.
+The block-4 model improves on the global ring in four of five datasets; The original SVM-Tanimoto comparator is competitive. The expanded JCIM snapshot also includes random forest, XGBoost and Chemprop in all five datasets. Chemprop has the highest original-representation mean ROC-AUC in ClinTox and Tox21; RF and XGBoost are near-tied with SVM in BACE and SIDER. No general predictive superiority is established. Fold SDs are descriptive, and bootstrap intervals are conditional on fitted models. ClinTox and Tox21 are additional benchmarks with overlapping chemical structures; this is not prospective clinical validation.
 
 ![Mean test ROC-AUC by block size](figures/block_order.png)
 
@@ -73,3 +73,9 @@ The research team has a separate local evidence archive containing derived array
 ## Citation, licensing, and release status
 
 This repository is a private-review release candidate. See `RELEASE_CHECKLIST.md`. The CFF and MIT templates require approved author and copyright information before activation. Do not cite the 2026 Zhang et al. DOI as the DOI of this software. Cite the manuscript and version-specific repository archive once available. Raw benchmark data originate from MoleculeNet/DeepChem, with separate terms. See [MoleculeNet (Wu et al., 2018)](https://doi.org/10.1039/C7SC02664A). No clinical or therapeutic recommendations are made.
+
+## JCIM extended experiments (phases 8–10)
+
+See `results/jcim/combined_summary.csv` for the expanded comparison and `research/qlstm_fase10/README.md` for reproduction and audit instructions. The original `scripts/reproduce.py figures` recreates the original snapshot, not the expanded JCIM plots. The extended code requires `xgboost==3.1.3` in addition to the pinned CPU environment. For Chemprop use its separate Python environment and run `python research/chemprop/export_inputs.py ROOT` to regenerate and verify the 50 private split files (tested); then `bash research/chemprop/setup.sh` and run `research/chemprop/run.py` in that environment. Chemprop training was performed by the human researcher, not by CI. Retain prediction archives privately. No author metadata, license, public URL or DOI is asserted yet.
+
+![Extended benchmark](figures/benchmark.png)
