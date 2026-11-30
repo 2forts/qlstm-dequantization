@@ -1,0 +1,13 @@
+{
+  "device": "cuda",
+  "torch": "2.15.0+cu132",
+  "numpy": "2.5.5",
+  "sklearn": "1.9.1",
+  "pandas": "3.1.1",
+  "python": "3.12.3",
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "cuda": "13.2",
+  "threads": 1,
+  "smoke": false,
+  "script_sha256": "a41f086339f59dd700c2feed21baeeeacd15c8df3fcde4c1b98fdab05557f247"
+}

@@ -1,0 +1,646 @@
+dataset,fold,partition,task,endpoint,positive,negative,missing
+BACE,0,train,0,Class,442,437,0
+BACE,0,val,0,Class,119,175,0
+BACE,0,test,0,Class,106,188,0
+BACE,1,train,0,Class,413,467,0
+BACE,1,val,0,Class,135,158,0
+BACE,1,test,0,Class,119,175,0
+BACE,2,train,0,Class,388,493,0
+BACE,2,val,0,Class,144,149,0
+BACE,2,test,0,Class,135,158,0
+BACE,3,train,0,Class,360,521,0
+BACE,3,val,0,Class,163,130,0
+BACE,3,test,0,Class,144,149,0
+BACE,4,train,0,Class,398,482,0
+BACE,4,val,0,Class,106,188,0
+BACE,4,test,0,Class,163,130,0
+BBBP,0,train,0,p_np,880,284,0
+BBBP,0,val,0,p_np,322,66,0
+BBBP,0,test,0,p_np,279,109,0
+BBBP,1,train,0,p_np,867,297,0
+BBBP,1,val,0,p_np,292,96,0
+BBBP,1,test,0,p_np,322,66,0
+BBBP,2,train,0,p_np,904,260,0
+BBBP,2,val,0,p_np,285,103,0
+BBBP,2,test,0,p_np,292,96,0
+BBBP,3,train,0,p_np,893,271,0
+BBBP,3,val,0,p_np,303,85,0
+BBBP,3,test,0,p_np,285,103,0
+BBBP,4,train,0,p_np,899,265,0
+BBBP,4,val,0,p_np,279,109,0
+BBBP,4,test,0,p_np,303,85,0
+SIDER,0,train,0,Hepatobiliary disorders,494,361,0
+SIDER,0,train,1,Metabolism and nutrition disorders,634,221,0
+SIDER,0,train,2,Product issues,15,840,0
+SIDER,0,train,3,Eye disorders,550,305,0
+SIDER,0,train,4,Investigations,720,135,0
+SIDER,0,train,5,Musculoskeletal and connective tissue disorders,638,217,0
+SIDER,0,train,6,Gastrointestinal disorders,794,61,0
+SIDER,0,train,7,Social circumstances,156,699,0
+SIDER,0,train,8,Immune system disorders,649,206,0
+SIDER,0,train,9,Reproductive system and breast disorders,486,369,0
+SIDER,0,train,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",237,618,0
+SIDER,0,train,11,General disorders and administration site conditions,782,73,0
+SIDER,0,train,12,Endocrine disorders,225,630,0
+SIDER,0,train,13,Surgical and medical procedures,125,730,0
+SIDER,0,train,14,Vascular disorders,684,171,0
+SIDER,0,train,15,Blood and lymphatic system disorders,567,288,0
+SIDER,0,train,16,Skin and subcutaneous tissue disorders,809,46,0
+SIDER,0,train,17,"Congenital, familial and genetic disorders",162,693,0
+SIDER,0,train,18,Infections and infestations,646,209,0
+SIDER,0,train,19,"Respiratory, thoracic and mediastinal disorders",648,207,0
+SIDER,0,train,20,Psychiatric disorders,648,207,0
+SIDER,0,train,21,Renal and urinary disorders,577,278,0
+SIDER,0,train,22,"Pregnancy, puerperium and perinatal conditions",86,769,0
+SIDER,0,train,23,Ear and labyrinth disorders,431,424,0
+SIDER,0,train,24,Cardiac disorders,608,247,0
+SIDER,0,train,25,Nervous system disorders,803,52,0
+SIDER,0,train,26,"Injury, poisoning and procedural complications",593,262,0
+SIDER,0,val,0,Hepatobiliary disorders,145,141,0
+SIDER,0,val,1,Metabolism and nutrition disorders,192,94,0
+SIDER,0,val,2,Product issues,5,281,0
+SIDER,0,val,3,Eye disorders,183,103,0
+SIDER,0,val,4,Investigations,229,57,0
+SIDER,0,val,5,Musculoskeletal and connective tissue disorders,197,89,0
+SIDER,0,val,6,Gastrointestinal disorders,261,25,0
+SIDER,0,val,7,Social circumstances,58,228,0
+SIDER,0,val,8,Immune system disorders,201,85,0
+SIDER,0,val,9,Reproductive system and breast disorders,140,146,0
+SIDER,0,val,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",78,208,0
+SIDER,0,val,11,General disorders and administration site conditions,265,21,0
+SIDER,0,val,12,Endocrine disorders,55,231,0
+SIDER,0,val,13,Surgical and medical procedures,52,234,0
+SIDER,0,val,14,Vascular disorders,227,59,0
+SIDER,0,val,15,Blood and lymphatic system disorders,173,113,0
+SIDER,0,val,16,Skin and subcutaneous tissue disorders,274,12,0
+SIDER,0,val,17,"Congenital, familial and genetic disorders",45,241,0
+SIDER,0,val,18,Infections and infestations,187,99,0
+SIDER,0,val,19,"Respiratory, thoracic and mediastinal disorders",219,67,0
+SIDER,0,val,20,Psychiatric disorders,206,80,0
+SIDER,0,val,21,Renal and urinary disorders,182,104,0
+SIDER,0,val,22,"Pregnancy, puerperium and perinatal conditions",27,259,0
+SIDER,0,val,23,Ear and labyrinth disorders,132,154,0
+SIDER,0,val,24,Cardiac disorders,212,74,0
+SIDER,0,val,25,Nervous system disorders,266,20,0
+SIDER,0,val,26,"Injury, poisoning and procedural complications",193,93,0
+SIDER,0,test,0,Hepatobiliary disorders,104,182,0
+SIDER,0,test,1,Metabolism and nutrition disorders,170,116,0
+SIDER,0,test,2,Product issues,2,284,0
+SIDER,0,test,3,Eye disorders,143,143,0
+SIDER,0,test,4,Investigations,202,84,0
+SIDER,0,test,5,Musculoskeletal and connective tissue disorders,162,124,0
+SIDER,0,test,6,Gastrointestinal disorders,243,43,0
+SIDER,0,test,7,Social circumstances,37,249,0
+SIDER,0,test,8,Immune system disorders,174,112,0
+SIDER,0,test,9,Reproductive system and breast disorders,101,185,0
+SIDER,0,test,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",61,225,0
+SIDER,0,test,11,General disorders and administration site conditions,245,41,0
+SIDER,0,test,12,Endocrine disorders,43,243,0
+SIDER,0,test,13,Surgical and medical procedures,36,250,0
+SIDER,0,test,14,Vascular disorders,197,89,0
+SIDER,0,test,15,Blood and lymphatic system disorders,145,141,0
+SIDER,0,test,16,Skin and subcutaneous tissue disorders,235,51,0
+SIDER,0,test,17,"Congenital, familial and genetic disorders",46,240,0
+SIDER,0,test,18,Infections and infestations,173,113,0
+SIDER,0,test,19,"Respiratory, thoracic and mediastinal disorders",193,93,0
+SIDER,0,test,20,Psychiatric disorders,162,124,0
+SIDER,0,test,21,Renal and urinary disorders,152,134,0
+SIDER,0,test,22,"Pregnancy, puerperium and perinatal conditions",12,274,0
+SIDER,0,test,23,Ear and labyrinth disorders,96,190,0
+SIDER,0,test,24,Cardiac disorders,168,118,0
+SIDER,0,test,25,Nervous system disorders,235,51,0
+SIDER,0,test,26,"Injury, poisoning and procedural complications",160,126,0
+SIDER,1,train,0,Hepatobiliary disorders,433,423,0
+SIDER,1,train,1,Metabolism and nutrition disorders,604,252,0
+SIDER,1,train,2,Product issues,13,843,0
+SIDER,1,train,3,Eye disorders,505,351,0
+SIDER,1,train,4,Investigations,686,170,0
+SIDER,1,train,5,Musculoskeletal and connective tissue disorders,592,264,0
+SIDER,1,train,6,Gastrointestinal disorders,780,76,0
+SIDER,1,train,7,Social circumstances,144,712,0
+SIDER,1,train,8,Immune system disorders,603,253,0
+SIDER,1,train,9,Reproductive system and breast disorders,429,427,0
+SIDER,1,train,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",223,633,0
+SIDER,1,train,11,General disorders and administration site conditions,769,87,0
+SIDER,1,train,12,Endocrine disorders,187,669,0
+SIDER,1,train,13,Surgical and medical procedures,124,732,0
+SIDER,1,train,14,Vascular disorders,654,202,0
+SIDER,1,train,15,Blood and lymphatic system disorders,522,334,0
+SIDER,1,train,16,Skin and subcutaneous tissue disorders,773,83,0
+SIDER,1,train,17,"Congenital, familial and genetic disorders",149,707,0
+SIDER,1,train,18,Infections and infestations,595,261,0
+SIDER,1,train,19,"Respiratory, thoracic and mediastinal disorders",627,229,0
+SIDER,1,train,20,Psychiatric disorders,597,259,0
+SIDER,1,train,21,Renal and urinary disorders,545,311,0
+SIDER,1,train,22,"Pregnancy, puerperium and perinatal conditions",70,786,0
+SIDER,1,train,23,Ear and labyrinth disorders,385,471,0
+SIDER,1,train,24,Cardiac disorders,571,285,0
+SIDER,1,train,25,Nervous system disorders,775,81,0
+SIDER,1,train,26,"Injury, poisoning and procedural complications",558,298,0
+SIDER,1,val,0,Hepatobiliary disorders,165,120,0
+SIDER,1,val,1,Metabolism and nutrition disorders,200,85,0
+SIDER,1,val,2,Product issues,4,281,0
+SIDER,1,val,3,Eye disorders,188,97,0
+SIDER,1,val,4,Investigations,236,49,0
+SIDER,1,val,5,Musculoskeletal and connective tissue disorders,208,77,0
+SIDER,1,val,6,Gastrointestinal disorders,257,28,0
+SIDER,1,val,7,Social circumstances,49,236,0
+SIDER,1,val,8,Immune system disorders,220,65,0
+SIDER,1,val,9,Reproductive system and breast disorders,158,127,0
+SIDER,1,val,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",75,210,0
+SIDER,1,val,11,General disorders and administration site conditions,258,27,0
+SIDER,1,val,12,Endocrine disorders,81,204,0
+SIDER,1,val,13,Surgical and medical procedures,37,248,0
+SIDER,1,val,14,Vascular disorders,227,58,0
+SIDER,1,val,15,Blood and lymphatic system disorders,190,95,0
+SIDER,1,val,16,Skin and subcutaneous tissue disorders,271,14,0
+SIDER,1,val,17,"Congenital, familial and genetic disorders",59,226,0
+SIDER,1,val,18,Infections and infestations,224,61,0
+SIDER,1,val,19,"Respiratory, thoracic and mediastinal disorders",214,71,0
+SIDER,1,val,20,Psychiatric disorders,213,72,0
+SIDER,1,val,21,Renal and urinary disorders,184,101,0
+SIDER,1,val,22,"Pregnancy, puerperium and perinatal conditions",28,257,0
+SIDER,1,val,23,Ear and labyrinth disorders,142,143,0
+SIDER,1,val,24,Cardiac disorders,205,80,0
+SIDER,1,val,25,Nervous system disorders,263,22,0
+SIDER,1,val,26,"Injury, poisoning and procedural complications",195,90,0
+SIDER,1,test,0,Hepatobiliary disorders,145,141,0
+SIDER,1,test,1,Metabolism and nutrition disorders,192,94,0
+SIDER,1,test,2,Product issues,5,281,0
+SIDER,1,test,3,Eye disorders,183,103,0
+SIDER,1,test,4,Investigations,229,57,0
+SIDER,1,test,5,Musculoskeletal and connective tissue disorders,197,89,0
+SIDER,1,test,6,Gastrointestinal disorders,261,25,0
+SIDER,1,test,7,Social circumstances,58,228,0
+SIDER,1,test,8,Immune system disorders,201,85,0
+SIDER,1,test,9,Reproductive system and breast disorders,140,146,0
+SIDER,1,test,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",78,208,0
+SIDER,1,test,11,General disorders and administration site conditions,265,21,0
+SIDER,1,test,12,Endocrine disorders,55,231,0
+SIDER,1,test,13,Surgical and medical procedures,52,234,0
+SIDER,1,test,14,Vascular disorders,227,59,0
+SIDER,1,test,15,Blood and lymphatic system disorders,173,113,0
+SIDER,1,test,16,Skin and subcutaneous tissue disorders,274,12,0
+SIDER,1,test,17,"Congenital, familial and genetic disorders",45,241,0
+SIDER,1,test,18,Infections and infestations,187,99,0
+SIDER,1,test,19,"Respiratory, thoracic and mediastinal disorders",219,67,0
+SIDER,1,test,20,Psychiatric disorders,206,80,0
+SIDER,1,test,21,Renal and urinary disorders,182,104,0
+SIDER,1,test,22,"Pregnancy, puerperium and perinatal conditions",27,259,0
+SIDER,1,test,23,Ear and labyrinth disorders,132,154,0
+SIDER,1,test,24,Cardiac disorders,212,74,0
+SIDER,1,test,25,Nervous system disorders,266,20,0
+SIDER,1,test,26,"Injury, poisoning and procedural complications",193,93,0
+SIDER,2,train,0,Hepatobiliary disorders,410,447,0
+SIDER,2,train,1,Metabolism and nutrition disorders,574,283,0
+SIDER,2,train,2,Product issues,10,847,0
+SIDER,2,train,3,Eye disorders,499,358,0
+SIDER,2,train,4,Investigations,663,194,0
+SIDER,2,train,5,Musculoskeletal and connective tissue disorders,564,293,0
+SIDER,2,train,6,Gastrointestinal disorders,777,80,0
+SIDER,2,train,7,Social circumstances,154,703,0
+SIDER,2,train,8,Immune system disorders,588,269,0
+SIDER,2,train,9,Reproductive system and breast disorders,397,460,0
+SIDER,2,train,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",212,645,0
+SIDER,2,train,11,General disorders and administration site conditions,766,91,0
+SIDER,2,train,12,Endocrine disorders,170,687,0
+SIDER,2,train,13,Surgical and medical procedures,133,724,0
+SIDER,2,train,14,Vascular disorders,647,210,0
+SIDER,2,train,15,Blood and lymphatic system disorders,500,357,0
+SIDER,2,train,16,Skin and subcutaneous tissue disorders,775,82,0
+SIDER,2,train,17,"Congenital, familial and genetic disorders",135,722,0
+SIDER,2,train,18,Infections and infestations,557,300,0
+SIDER,2,train,19,"Respiratory, thoracic and mediastinal disorders",627,230,0
+SIDER,2,train,20,Psychiatric disorders,588,269,0
+SIDER,2,train,21,Renal and urinary disorders,530,327,0
+SIDER,2,train,22,"Pregnancy, puerperium and perinatal conditions",68,789,0
+SIDER,2,train,23,Ear and labyrinth disorders,377,480,0
+SIDER,2,train,24,Cardiac disorders,591,266,0
+SIDER,2,train,25,Nervous system disorders,776,81,0
+SIDER,2,train,26,"Injury, poisoning and procedural complications",554,303,0
+SIDER,2,val,0,Hepatobiliary disorders,168,117,0
+SIDER,2,val,1,Metabolism and nutrition disorders,222,63,0
+SIDER,2,val,2,Product issues,8,277,0
+SIDER,2,val,3,Eye disorders,189,96,0
+SIDER,2,val,4,Investigations,252,33,0
+SIDER,2,val,5,Musculoskeletal and connective tissue disorders,225,60,0
+SIDER,2,val,6,Gastrointestinal disorders,264,21,0
+SIDER,2,val,7,Social circumstances,48,237,0
+SIDER,2,val,8,Immune system disorders,216,69,0
+SIDER,2,val,9,Reproductive system and breast disorders,172,113,0
+SIDER,2,val,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",89,196,0
+SIDER,2,val,11,General disorders and administration site conditions,268,17,0
+SIDER,2,val,12,Endocrine disorders,72,213,0
+SIDER,2,val,13,Surgical and medical procedures,43,242,0
+SIDER,2,val,14,Vascular disorders,234,51,0
+SIDER,2,val,15,Blood and lymphatic system disorders,195,90,0
+SIDER,2,val,16,Skin and subcutaneous tissue disorders,272,13,0
+SIDER,2,val,17,"Congenital, familial and genetic disorders",59,226,0
+SIDER,2,val,18,Infections and infestations,225,60,0
+SIDER,2,val,19,"Respiratory, thoracic and mediastinal disorders",219,66,0
+SIDER,2,val,20,Psychiatric disorders,215,70,0
+SIDER,2,val,21,Renal and urinary disorders,197,88,0
+SIDER,2,val,22,"Pregnancy, puerperium and perinatal conditions",29,256,0
+SIDER,2,val,23,Ear and labyrinth disorders,140,145,0
+SIDER,2,val,24,Cardiac disorders,192,93,0
+SIDER,2,val,25,Nervous system disorders,265,20,0
+SIDER,2,val,26,"Injury, poisoning and procedural complications",197,88,0
+SIDER,2,test,0,Hepatobiliary disorders,165,120,0
+SIDER,2,test,1,Metabolism and nutrition disorders,200,85,0
+SIDER,2,test,2,Product issues,4,281,0
+SIDER,2,test,3,Eye disorders,188,97,0
+SIDER,2,test,4,Investigations,236,49,0
+SIDER,2,test,5,Musculoskeletal and connective tissue disorders,208,77,0
+SIDER,2,test,6,Gastrointestinal disorders,257,28,0
+SIDER,2,test,7,Social circumstances,49,236,0
+SIDER,2,test,8,Immune system disorders,220,65,0
+SIDER,2,test,9,Reproductive system and breast disorders,158,127,0
+SIDER,2,test,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",75,210,0
+SIDER,2,test,11,General disorders and administration site conditions,258,27,0
+SIDER,2,test,12,Endocrine disorders,81,204,0
+SIDER,2,test,13,Surgical and medical procedures,37,248,0
+SIDER,2,test,14,Vascular disorders,227,58,0
+SIDER,2,test,15,Blood and lymphatic system disorders,190,95,0
+SIDER,2,test,16,Skin and subcutaneous tissue disorders,271,14,0
+SIDER,2,test,17,"Congenital, familial and genetic disorders",59,226,0
+SIDER,2,test,18,Infections and infestations,224,61,0
+SIDER,2,test,19,"Respiratory, thoracic and mediastinal disorders",214,71,0
+SIDER,2,test,20,Psychiatric disorders,213,72,0
+SIDER,2,test,21,Renal and urinary disorders,184,101,0
+SIDER,2,test,22,"Pregnancy, puerperium and perinatal conditions",28,257,0
+SIDER,2,test,23,Ear and labyrinth disorders,142,143,0
+SIDER,2,test,24,Cardiac disorders,205,80,0
+SIDER,2,test,25,Nervous system disorders,263,22,0
+SIDER,2,test,26,"Injury, poisoning and procedural complications",195,90,0
+SIDER,3,train,0,Hepatobiliary disorders,414,443,0
+SIDER,3,train,1,Metabolism and nutrition disorders,562,295,0
+SIDER,3,train,2,Product issues,11,846,0
+SIDER,3,train,3,Eye disorders,514,343,0
+SIDER,3,train,4,Investigations,667,190,0
+SIDER,3,train,5,Musculoskeletal and connective tissue disorders,567,290,0
+SIDER,3,train,6,Gastrointestinal disorders,761,96,0
+SIDER,3,train,7,Social circumstances,144,713,0
+SIDER,3,train,8,Immune system disorders,595,262,0
+SIDER,3,train,9,Reproductive system and breast disorders,399,458,0
+SIDER,3,train,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",214,643,0
+SIDER,3,train,11,General disorders and administration site conditions,768,89,0
+SIDER,3,train,12,Endocrine disorders,179,678,0
+SIDER,3,train,13,Surgical and medical procedures,125,732,0
+SIDER,3,train,14,Vascular disorders,651,206,0
+SIDER,3,train,15,Blood and lymphatic system disorders,508,349,0
+SIDER,3,train,16,Skin and subcutaneous tissue disorders,780,77,0
+SIDER,3,train,17,"Congenital, familial and genetic disorders",150,707,0
+SIDER,3,train,18,Infections and infestations,584,273,0
+SIDER,3,train,19,"Respiratory, thoracic and mediastinal disorders",626,231,0
+SIDER,3,train,20,Psychiatric disorders,581,276,0
+SIDER,3,train,21,Renal and urinary disorders,518,339,0
+SIDER,3,train,22,"Pregnancy, puerperium and perinatal conditions",67,790,0
+SIDER,3,train,23,Ear and labyrinth disorders,370,487,0
+SIDER,3,train,24,Cardiac disorders,585,272,0
+SIDER,3,train,25,Nervous system disorders,764,93,0
+SIDER,3,train,26,"Injury, poisoning and procedural complications",548,309,0
+SIDER,3,val,0,Hepatobiliary disorders,161,124,0
+SIDER,3,val,1,Metabolism and nutrition disorders,212,73,0
+SIDER,3,val,2,Product issues,3,282,0
+SIDER,3,val,3,Eye disorders,173,112,0
+SIDER,3,val,4,Investigations,232,53,0
+SIDER,3,val,5,Musculoskeletal and connective tissue disorders,205,80,0
+SIDER,3,val,6,Gastrointestinal disorders,273,12,0
+SIDER,3,val,7,Social circumstances,59,226,0
+SIDER,3,val,8,Immune system disorders,213,72,0
+SIDER,3,val,9,Reproductive system and breast disorders,156,129,0
+SIDER,3,val,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",73,212,0
+SIDER,3,val,11,General disorders and administration site conditions,256,29,0
+SIDER,3,val,12,Endocrine disorders,72,213,0
+SIDER,3,val,13,Surgical and medical procedures,45,240,0
+SIDER,3,val,14,Vascular disorders,223,62,0
+SIDER,3,val,15,Blood and lymphatic system disorders,182,103,0
+SIDER,3,val,16,Skin and subcutaneous tissue disorders,266,19,0
+SIDER,3,val,17,"Congenital, familial and genetic disorders",44,241,0
+SIDER,3,val,18,Infections and infestations,197,88,0
+SIDER,3,val,19,"Respiratory, thoracic and mediastinal disorders",215,70,0
+SIDER,3,val,20,Psychiatric disorders,220,65,0
+SIDER,3,val,21,Renal and urinary disorders,196,89,0
+SIDER,3,val,22,"Pregnancy, puerperium and perinatal conditions",29,256,0
+SIDER,3,val,23,Ear and labyrinth disorders,149,136,0
+SIDER,3,val,24,Cardiac disorders,211,74,0
+SIDER,3,val,25,Nervous system disorders,275,10,0
+SIDER,3,val,26,"Injury, poisoning and procedural complications",201,84,0
+SIDER,3,test,0,Hepatobiliary disorders,168,117,0
+SIDER,3,test,1,Metabolism and nutrition disorders,222,63,0
+SIDER,3,test,2,Product issues,8,277,0
+SIDER,3,test,3,Eye disorders,189,96,0
+SIDER,3,test,4,Investigations,252,33,0
+SIDER,3,test,5,Musculoskeletal and connective tissue disorders,225,60,0
+SIDER,3,test,6,Gastrointestinal disorders,264,21,0
+SIDER,3,test,7,Social circumstances,48,237,0
+SIDER,3,test,8,Immune system disorders,216,69,0
+SIDER,3,test,9,Reproductive system and breast disorders,172,113,0
+SIDER,3,test,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",89,196,0
+SIDER,3,test,11,General disorders and administration site conditions,268,17,0
+SIDER,3,test,12,Endocrine disorders,72,213,0
+SIDER,3,test,13,Surgical and medical procedures,43,242,0
+SIDER,3,test,14,Vascular disorders,234,51,0
+SIDER,3,test,15,Blood and lymphatic system disorders,195,90,0
+SIDER,3,test,16,Skin and subcutaneous tissue disorders,272,13,0
+SIDER,3,test,17,"Congenital, familial and genetic disorders",59,226,0
+SIDER,3,test,18,Infections and infestations,225,60,0
+SIDER,3,test,19,"Respiratory, thoracic and mediastinal disorders",219,66,0
+SIDER,3,test,20,Psychiatric disorders,215,70,0
+SIDER,3,test,21,Renal and urinary disorders,197,88,0
+SIDER,3,test,22,"Pregnancy, puerperium and perinatal conditions",29,256,0
+SIDER,3,test,23,Ear and labyrinth disorders,140,145,0
+SIDER,3,test,24,Cardiac disorders,192,93,0
+SIDER,3,test,25,Nervous system disorders,265,20,0
+SIDER,3,test,26,"Injury, poisoning and procedural complications",197,88,0
+SIDER,4,train,0,Hepatobiliary disorders,478,378,0
+SIDER,4,train,1,Metabolism and nutrition disorders,614,242,0
+SIDER,4,train,2,Product issues,17,839,0
+SIDER,4,train,3,Eye disorders,560,296,0
+SIDER,4,train,4,Investigations,717,139,0
+SIDER,4,train,5,Musculoskeletal and connective tissue disorders,630,226,0
+SIDER,4,train,6,Gastrointestinal disorders,782,74,0
+SIDER,4,train,7,Social circumstances,155,701,0
+SIDER,4,train,8,Immune system disorders,637,219,0
+SIDER,4,train,9,Reproductive system and breast disorders,470,386,0
+SIDER,4,train,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",242,614,0
+SIDER,4,train,11,General disorders and administration site conditions,791,65,0
+SIDER,4,train,12,Endocrine disorders,208,648,0
+SIDER,4,train,13,Surgical and medical procedures,132,724,0
+SIDER,4,train,14,Vascular disorders,688,168,0
+SIDER,4,train,15,Blood and lymphatic system disorders,558,298,0
+SIDER,4,train,16,Skin and subcutaneous tissue disorders,817,39,0
+SIDER,4,train,17,"Congenital, familial and genetic disorders",163,693,0
+SIDER,4,train,18,Infections and infestations,636,220,0
+SIDER,4,train,19,"Respiratory, thoracic and mediastinal disorders",652,204,0
+SIDER,4,train,20,Psychiatric disorders,634,222,0
+SIDER,4,train,21,Renal and urinary disorders,563,293,0
+SIDER,4,train,22,"Pregnancy, puerperium and perinatal conditions",84,772,0
+SIDER,4,train,23,Ear and labyrinth disorders,414,442,0
+SIDER,4,train,24,Cardiac disorders,609,247,0
+SIDER,4,train,25,Nervous system disorders,794,62,0
+SIDER,4,train,26,"Injury, poisoning and procedural complications",585,271,0
+SIDER,4,val,0,Hepatobiliary disorders,104,182,0
+SIDER,4,val,1,Metabolism and nutrition disorders,170,116,0
+SIDER,4,val,2,Product issues,2,284,0
+SIDER,4,val,3,Eye disorders,143,143,0
+SIDER,4,val,4,Investigations,202,84,0
+SIDER,4,val,5,Musculoskeletal and connective tissue disorders,162,124,0
+SIDER,4,val,6,Gastrointestinal disorders,243,43,0
+SIDER,4,val,7,Social circumstances,37,249,0
+SIDER,4,val,8,Immune system disorders,174,112,0
+SIDER,4,val,9,Reproductive system and breast disorders,101,185,0
+SIDER,4,val,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",61,225,0
+SIDER,4,val,11,General disorders and administration site conditions,245,41,0
+SIDER,4,val,12,Endocrine disorders,43,243,0
+SIDER,4,val,13,Surgical and medical procedures,36,250,0
+SIDER,4,val,14,Vascular disorders,197,89,0
+SIDER,4,val,15,Blood and lymphatic system disorders,145,141,0
+SIDER,4,val,16,Skin and subcutaneous tissue disorders,235,51,0
+SIDER,4,val,17,"Congenital, familial and genetic disorders",46,240,0
+SIDER,4,val,18,Infections and infestations,173,113,0
+SIDER,4,val,19,"Respiratory, thoracic and mediastinal disorders",193,93,0
+SIDER,4,val,20,Psychiatric disorders,162,124,0
+SIDER,4,val,21,Renal and urinary disorders,152,134,0
+SIDER,4,val,22,"Pregnancy, puerperium and perinatal conditions",12,274,0
+SIDER,4,val,23,Ear and labyrinth disorders,96,190,0
+SIDER,4,val,24,Cardiac disorders,168,118,0
+SIDER,4,val,25,Nervous system disorders,235,51,0
+SIDER,4,val,26,"Injury, poisoning and procedural complications",160,126,0
+SIDER,4,test,0,Hepatobiliary disorders,161,124,0
+SIDER,4,test,1,Metabolism and nutrition disorders,212,73,0
+SIDER,4,test,2,Product issues,3,282,0
+SIDER,4,test,3,Eye disorders,173,112,0
+SIDER,4,test,4,Investigations,232,53,0
+SIDER,4,test,5,Musculoskeletal and connective tissue disorders,205,80,0
+SIDER,4,test,6,Gastrointestinal disorders,273,12,0
+SIDER,4,test,7,Social circumstances,59,226,0
+SIDER,4,test,8,Immune system disorders,213,72,0
+SIDER,4,test,9,Reproductive system and breast disorders,156,129,0
+SIDER,4,test,10,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)",73,212,0
+SIDER,4,test,11,General disorders and administration site conditions,256,29,0
+SIDER,4,test,12,Endocrine disorders,72,213,0
+SIDER,4,test,13,Surgical and medical procedures,45,240,0
+SIDER,4,test,14,Vascular disorders,223,62,0
+SIDER,4,test,15,Blood and lymphatic system disorders,182,103,0
+SIDER,4,test,16,Skin and subcutaneous tissue disorders,266,19,0
+SIDER,4,test,17,"Congenital, familial and genetic disorders",44,241,0
+SIDER,4,test,18,Infections and infestations,197,88,0
+SIDER,4,test,19,"Respiratory, thoracic and mediastinal disorders",215,70,0
+SIDER,4,test,20,Psychiatric disorders,220,65,0
+SIDER,4,test,21,Renal and urinary disorders,196,89,0
+SIDER,4,test,22,"Pregnancy, puerperium and perinatal conditions",29,256,0
+SIDER,4,test,23,Ear and labyrinth disorders,149,136,0
+SIDER,4,test,24,Cardiac disorders,211,74,0
+SIDER,4,test,25,Nervous system disorders,275,10,0
+SIDER,4,test,26,"Injury, poisoning and procedural complications",201,84,0
+ClinTox,0,train,0,FDA_APPROVED,798,50,0
+ClinTox,0,train,1,CT_TOX,60,787,1
+ClinTox,0,val,0,FDA_APPROVED,269,14,0
+ClinTox,0,val,1,CT_TOX,15,268,0
+ClinTox,0,test,0,FDA_APPROVED,273,10,0
+ClinTox,0,test,1,CT_TOX,16,267,0
+ClinTox,1,train,0,FDA_APPROVED,806,42,0
+ClinTox,1,train,1,CT_TOX,54,794,0
+ClinTox,1,val,0,FDA_APPROVED,265,18,0
+ClinTox,1,val,1,CT_TOX,22,260,1
+ClinTox,1,test,0,FDA_APPROVED,269,14,0
+ClinTox,1,test,1,CT_TOX,15,268,0
+ClinTox,2,train,0,FDA_APPROVED,807,41,0
+ClinTox,2,train,1,CT_TOX,50,798,0
+ClinTox,2,val,0,FDA_APPROVED,268,15,0
+ClinTox,2,val,1,CT_TOX,19,264,0
+ClinTox,2,test,0,FDA_APPROVED,265,18,0
+ClinTox,2,test,1,CT_TOX,22,260,1
+ClinTox,3,train,0,FDA_APPROVED,807,42,0
+ClinTox,3,train,1,CT_TOX,53,795,1
+ClinTox,3,val,0,FDA_APPROVED,265,17,0
+ClinTox,3,val,1,CT_TOX,19,263,0
+ClinTox,3,test,0,FDA_APPROVED,268,15,0
+ClinTox,3,test,1,CT_TOX,19,264,0
+ClinTox,4,train,0,FDA_APPROVED,802,47,0
+ClinTox,4,train,1,CT_TOX,56,792,1
+ClinTox,4,val,0,FDA_APPROVED,273,10,0
+ClinTox,4,val,1,CT_TOX,16,267,0
+ClinTox,4,test,0,FDA_APPROVED,265,17,0
+ClinTox,4,test,1,CT_TOX,19,263,0
+Tox21,0,train,0,NR-AR,259,3816,390
+Tox21,0,train,1,NR-AR-LBD,188,3512,765
+Tox21,0,train,2,NR-AhR,581,3012,872
+Tox21,0,train,3,NR-Aromatase,245,2825,1395
+Tox21,0,train,4,NR-ER,539,2789,1137
+Tox21,0,train,5,NR-ER-LBD,250,3574,641
+Tox21,0,train,6,NR-PPAR-gamma,123,3318,1024
+Tox21,0,train,7,SR-ARE,649,2378,1438
+Tox21,0,train,8,SR-ATAD5,190,3723,552
+Tox21,0,train,9,SR-HSE,233,3221,1011
+Tox21,0,train,10,SR-MMP,656,2443,1366
+Tox21,0,train,11,SR-p53,331,3369,765
+Tox21,0,val,0,NR-AR,24,1370,95
+Tox21,0,val,1,NR-AR-LBD,19,1302,168
+Tox21,0,val,2,NR-AhR,160,1097,232
+Tox21,0,val,3,NR-Aromatase,34,1119,336
+Tox21,0,val,4,NR-ER,140,1078,271
+Tox21,0,val,5,NR-ER-LBD,53,1312,124
+Tox21,0,val,6,NR-PPAR-gamma,24,1270,195
+Tox21,0,val,7,SR-ARE,146,1088,255
+Tox21,0,val,8,SR-ATAD5,37,1332,120
+Tox21,0,val,9,SR-HSE,61,1279,149
+Tox21,0,val,10,SR-MMP,193,981,315
+Tox21,0,val,11,SR-p53,53,1282,154
+Tox21,0,test,0,NR-AR,16,1654,77
+Tox21,0,test,1,NR-AR-LBD,23,1595,129
+Tox21,0,test,2,NR-AhR,21,1571,155
+Tox21,0,test,3,NR-Aromatase,16,1484,247
+Tox21,0,test,4,NR-ER,89,1436,222
+Tox21,0,test,5,NR-ER-LBD,35,1606,106
+Tox21,0,test,6,NR-PPAR-gamma,37,1577,133
+Tox21,0,test,7,SR-ARE,140,1352,255
+Tox21,0,test,8,SR-ATAD5,35,1632,80
+Tox21,0,test,9,SR-HSE,74,1510,163
+Tox21,0,test,10,SR-MMP,54,1389,304
+Tox21,0,test,11,SR-p53,35,1589,123
+Tox21,1,train,0,NR-AR,172,4219,332
+Tox21,1,train,1,NR-AR-LBD,139,3949,635
+Tox21,1,train,2,NR-AhR,377,3626,720
+Tox21,1,train,3,NR-Aromatase,185,3396,1142
+Tox21,1,train,4,NR-ER,412,3323,988
+Tox21,1,train,5,NR-ER-LBD,184,4015,524
+Tox21,1,train,6,NR-PPAR-gamma,118,3790,815
+Tox21,1,train,7,SR-ARE,578,2917,1228
+Tox21,1,train,8,SR-ATAD5,137,4133,453
+Tox21,1,train,9,SR-HSE,235,3641,847
+Tox21,1,train,10,SR-MMP,489,3030,1204
+Tox21,1,train,11,SR-p53,241,3834,648
+Tox21,1,val,0,NR-AR,103,1251,135
+Tox21,1,val,1,NR-AR-LBD,72,1158,259
+Tox21,1,val,2,NR-AhR,225,957,307
+Tox21,1,val,3,NR-Aromatase,76,913,500
+Tox21,1,val,4,NR-ER,216,902,371
+Tox21,1,val,5,NR-ER-LBD,101,1165,223
+Tox21,1,val,6,NR-PPAR-gamma,42,1105,342
+Tox21,1,val,7,SR-ARE,211,813,465
+Tox21,1,val,8,SR-ATAD5,88,1222,179
+Tox21,1,val,9,SR-HSE,72,1090,327
+Tox21,1,val,10,SR-MMP,221,802,466
+Tox21,1,val,11,SR-p53,125,1124,240
+Tox21,1,test,0,NR-AR,24,1370,95
+Tox21,1,test,1,NR-AR-LBD,19,1302,168
+Tox21,1,test,2,NR-AhR,160,1097,232
+Tox21,1,test,3,NR-Aromatase,34,1119,336
+Tox21,1,test,4,NR-ER,140,1078,271
+Tox21,1,test,5,NR-ER-LBD,53,1312,124
+Tox21,1,test,6,NR-PPAR-gamma,24,1270,195
+Tox21,1,test,7,SR-ARE,146,1088,255
+Tox21,1,test,8,SR-ATAD5,37,1332,120
+Tox21,1,test,9,SR-HSE,61,1279,149
+Tox21,1,test,10,SR-MMP,193,981,315
+Tox21,1,test,11,SR-p53,53,1282,154
+Tox21,2,train,0,NR-AR,140,4291,293
+Tox21,2,train,1,NR-AR-LBD,123,4073,528
+Tox21,2,train,2,NR-AhR,349,3716,659
+Tox21,2,train,3,NR-Aromatase,126,3580,1018
+Tox21,2,train,4,NR-ER,403,3463,858
+Tox21,2,train,5,NR-ER-LBD,167,4139,418
+Tox21,2,train,6,NR-PPAR-gamma,99,3978,647
+Tox21,2,train,7,SR-ARE,496,3238,990
+Tox21,2,train,8,SR-ATAD5,126,4231,367
+Tox21,2,train,9,SR-HSE,200,3864,660
+Tox21,2,train,10,SR-MMP,435,3232,1057
+Tox21,2,train,11,SR-p53,196,4027,501
+Tox21,2,val,0,NR-AR,56,1298,134
+Tox21,2,val,1,NR-AR-LBD,35,1178,275
+Tox21,2,val,2,NR-AhR,188,1007,293
+Tox21,2,val,3,NR-Aromatase,93,935,460
+Tox21,2,val,4,NR-ER,149,938,401
+Tox21,2,val,5,NR-ER-LBD,70,1188,230
+Tox21,2,val,6,NR-PPAR-gamma,43,1082,363
+Tox21,2,val,7,SR-ARE,228,767,493
+Tox21,2,val,8,SR-ATAD5,48,1234,206
+Tox21,2,val,9,SR-HSE,96,1056,336
+Tox21,2,val,10,SR-MMP,247,779,462
+Tox21,2,val,11,SR-p53,98,1089,301
+Tox21,2,test,0,NR-AR,103,1251,135
+Tox21,2,test,1,NR-AR-LBD,72,1158,259
+Tox21,2,test,2,NR-AhR,225,957,307
+Tox21,2,test,3,NR-Aromatase,76,913,500
+Tox21,2,test,4,NR-ER,216,902,371
+Tox21,2,test,5,NR-ER-LBD,101,1165,223
+Tox21,2,test,6,NR-PPAR-gamma,42,1105,342
+Tox21,2,test,7,SR-ARE,211,813,465
+Tox21,2,test,8,SR-ATAD5,88,1222,179
+Tox21,2,test,9,SR-HSE,72,1090,327
+Tox21,2,test,10,SR-MMP,221,802,466
+Tox21,2,test,11,SR-p53,125,1124,240
+Tox21,3,train,0,NR-AR,143,4275,307
+Tox21,3,train,1,NR-AR-LBD,114,4055,556
+Tox21,3,train,2,NR-AhR,406,3625,694
+Tox21,3,train,3,NR-Aromatase,126,3516,1083
+Tox21,3,train,4,NR-ER,445,3416,864
+Tox21,3,train,5,NR-ER-LBD,189,4083,453
+Tox21,3,train,6,NR-PPAR-gamma,103,3952,670
+Tox21,3,train,7,SR-ARE,497,3253,975
+Tox21,3,train,8,SR-ATAD5,160,4186,379
+Tox21,3,train,9,SR-HSE,207,3879,639
+Tox21,3,train,10,SR-MMP,468,3172,1085
+Tox21,3,train,11,SR-p53,213,3995,517
+Tox21,3,val,0,NR-AR,100,1267,121
+Tox21,3,val,1,NR-AR-LBD,81,1176,231
+Tox21,3,val,2,NR-AhR,168,1048,272
+Tox21,3,val,3,NR-Aromatase,76,977,435
+Tox21,3,val,4,NR-ER,174,949,365
+Tox21,3,val,5,NR-ER-LBD,79,1221,188
+Tox21,3,val,6,NR-PPAR-gamma,38,1131,319
+Tox21,3,val,7,SR-ARE,210,798,480
+Tox21,3,val,8,SR-ATAD5,54,1267,167
+Tox21,3,val,9,SR-HSE,65,1075,348
+Tox21,3,val,10,SR-MMP,188,862,438
+Tox21,3,val,11,SR-p53,108,1156,224
+Tox21,3,test,0,NR-AR,56,1298,134
+Tox21,3,test,1,NR-AR-LBD,35,1178,275
+Tox21,3,test,2,NR-AhR,188,1007,293
+Tox21,3,test,3,NR-Aromatase,93,935,460
+Tox21,3,test,4,NR-ER,149,938,401
+Tox21,3,test,5,NR-ER-LBD,70,1188,230
+Tox21,3,test,6,NR-PPAR-gamma,43,1082,363
+Tox21,3,test,7,SR-ARE,228,767,493
+Tox21,3,test,8,SR-ATAD5,48,1234,206
+Tox21,3,test,9,SR-HSE,96,1056,336
+Tox21,3,test,10,SR-MMP,247,779,462
+Tox21,3,test,11,SR-p53,98,1089,301
+Tox21,4,train,0,NR-AR,183,3919,364
+Tox21,4,train,1,NR-AR-LBD,126,3638,702
+Tox21,4,train,2,NR-AhR,573,3061,832
+Tox21,4,train,3,NR-Aromatase,203,2967,1296
+Tox21,4,train,4,NR-ER,505,2918,1043
+Tox21,4,train,5,NR-ER-LBD,224,3665,577
+Tox21,4,train,6,NR-PPAR-gamma,109,3457,900
+Tox21,4,train,7,SR-ARE,585,2668,1213
+Tox21,4,train,8,SR-ATAD5,173,3788,505
+Tox21,4,train,9,SR-HSE,229,3425,812
+Tox21,4,train,10,SR-MMP,661,2562,1243
+Tox21,4,train,11,SR-p53,276,3495,695
+Tox21,4,val,0,NR-AR,16,1654,77
+Tox21,4,val,1,NR-AR-LBD,23,1595,129
+Tox21,4,val,2,NR-AhR,21,1571,155
+Tox21,4,val,3,NR-Aromatase,16,1484,247
+Tox21,4,val,4,NR-ER,89,1436,222
+Tox21,4,val,5,NR-ER-LBD,35,1606,106
+Tox21,4,val,6,NR-PPAR-gamma,37,1577,133
+Tox21,4,val,7,SR-ARE,140,1352,255
+Tox21,4,val,8,SR-ATAD5,35,1632,80
+Tox21,4,val,9,SR-HSE,74,1510,163
+Tox21,4,val,10,SR-MMP,54,1389,304
+Tox21,4,val,11,SR-p53,35,1589,123
+Tox21,4,test,0,NR-AR,100,1267,121
+Tox21,4,test,1,NR-AR-LBD,81,1176,231
+Tox21,4,test,2,NR-AhR,168,1048,272
+Tox21,4,test,3,NR-Aromatase,76,977,435
+Tox21,4,test,4,NR-ER,174,949,365
+Tox21,4,test,5,NR-ER-LBD,79,1221,188
+Tox21,4,test,6,NR-PPAR-gamma,38,1131,319
+Tox21,4,test,7,SR-ARE,210,798,480
+Tox21,4,test,8,SR-ATAD5,54,1267,167
+Tox21,4,test,9,SR-HSE,65,1075,348
+Tox21,4,test,10,SR-MMP,188,862,438
+Tox21,4,test,11,SR-p53,108,1156,224

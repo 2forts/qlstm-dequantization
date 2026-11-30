@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the archived release and associated manuscript when available."
-title: "Exact Classical Evaluation and Interaction-Order Scaling of Quantum LSTM Circuits for Molecular Property Prediction"
+title: "Exact Classical Evaluation of Quantum LSTM Circuits for Molecular Property Prediction"
 type: software
-version: 0.1.0
+version: 0.2.0
 authors:
   - family-names: "REPLACE WITH VERIFIED SURNAME"
     given-names: "REPLACE WITH VERIFIED GIVEN NAME"

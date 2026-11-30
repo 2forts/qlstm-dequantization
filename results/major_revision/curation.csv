@@ -1,0 +1,6 @@
+dataset,raw,invalid,duplicate_rows,conflicting_endpoint_groups,conflicting_endpoint_groups_with_distinct_isomeric_smiles,no_label_removed,retained,multifragment_retained,acyclic
+BACE,1513,0,30,16,16,16,1467,0,5
+BBBP,2050,11,86,13,4,13,1940,104,95
+SIDER,1427,0,0,0,0,0,1427,182,154
+ClinTox,1484,4,46,41,3,20,1414,14,128
+Tox21,7831,8,122,47,47,0,7701,242,1747

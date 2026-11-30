@@ -2,7 +2,32 @@
 
 Research code and aggregate results accompanying the manuscript *Exact Classical Evaluation of Quantum LSTM Circuits for Molecular Property Prediction* (review draft, not peer reviewed). This is an independent reconstruction of circuit templates in [Zhang et al. (2026)](https://doi.org/10.1140/epjqt/s40507-026-00467-1), not a reproduction of their unavailable implementation or data splits. No quantum hardware was used.
 
-## Main findings
+## Major revision (five paired seeds and analytical extensions)
+
+The latest author-review manuscript extends the original results with a ring-specific bond-dimension-four MPS sampling construction, a product-form finite-shot estimator for ideal full-register samples, and 625 GPU model–fold–seed fits (five datasets, five folds, five shared seeds, five models). The estimators have different relative RMS shot requirements under the stated assumptions; the direct parity estimator scales exponentially with order, whereas the product-form estimator scales linearly. This is not a general quantum-hardware lower bound. Established simulation and Monte Carlo techniques underpin these specializations.
+
+Mean ROC-AUC for the **separate five-seed study**:
+
+| Benchmark | Global ring | Block 4 | No CNOT | MLP | Gated tanh |
+|---|---:|---:|---:|---:|---:|
+| BACE | 0.7414 | 0.7495 | 0.7256 | 0.6849 | 0.7030 |
+| BBBP | 0.7586 | 0.8406 | 0.8382 | 0.8230 | 0.8409 |
+| SIDER | 0.5459 | 0.5642 | 0.5668 | 0.5698 | 0.5663 |
+| ClinTox | 0.5893 | 0.6918 | 0.7124 | 0.6928 | 0.6315 |
+| Tox21 | 0.5866 | 0.6602 | 0.6780 | 0.6794 | 0.6776 |
+
+Block 4 exceeds the global ring in mean ROC-AUC on all five datasets, and shows lower mean within-fold seed SD; the no-CNOT model exceeds block 4 on SIDER, ClinTox and Tox21. The global ring has larger measured encoder-gradient norms, not smaller ones, so uniform-angle Jacobian theory alone does not explain the predictive differences. The original classical baselines remain separate; no general advantage is claimed. A one-seed sensitivity experiment on 15 alternative Tox21 fits retains both contrast signs. See the [major-revision protocol](research/major_revision/README.md), [results](results/major_revision/README.md) and [data contract](DATA_CONTRACT.md).
+
+Quick data-independent commands:
+
+```bash
+python scripts/major_revision.py theory
+python scripts/major_revision.py figures
+```
+
+The original tables below are preserved for provenance. The repository does not include raw molecular data, individual predictions, weights, institutional bibliographic exports or manuscript source. This remains an author-review candidate, not an accepted or independently reproduced publication.
+
+## Main findings (original one-seed study)
 
 The ordered RX/CNOT ring admits exact classical local expectation evaluation with linear cost in circuit width. Under independent uniform angles, the expected squared Jacobian per output falls asymptotically as `3/(2n)`; fixed-size blocks preserve a width-independent value. These results concern circuit observables, not a universal loss-gradient or quantum-advantage claim.
 
@@ -16,7 +41,7 @@ Mean ROC-AUC across five chemical-group folds (64-dimensional gated models):
 | ClinTox | 0.5690 | 0.6712 | 0.6456 | 0.8068 |
 | Tox21 | 0.5909 | 0.6592 | 0.6843 | 0.6989 |
 
-The block-4 model improves on the global ring in four of five datasets; The original SVM-Tanimoto comparator is competitive. The expanded JCIM snapshot also includes random forest, XGBoost and Chemprop in all five datasets. Chemprop has the highest original-representation mean ROC-AUC in ClinTox and Tox21; RF and XGBoost are near-tied with SVM in BACE and SIDER. No general predictive superiority is established. Fold SDs are descriptive, and bootstrap intervals are conditional on fitted models. ClinTox and Tox21 are additional benchmarks with overlapping chemical structures; this is not prospective clinical validation.
+The block-4 model improves on the global ring in four of five datasets; the original SVM-Tanimoto comparator is competitive. The expanded JCIM snapshot also includes random forest, XGBoost and Chemprop in all five datasets. Chemprop has the highest original-representation mean ROC-AUC in ClinTox and Tox21; RF and XGBoost are near-tied with SVM in BACE and SIDER. No general predictive superiority is established. Fold SDs are descriptive, and bootstrap intervals are conditional on fitted models. ClinTox and Tox21 are additional benchmarks with overlapping chemical structures; this is not prospective clinical validation.
 
 ![Mean test ROC-AUC by block size](figures/block_order.png)
 

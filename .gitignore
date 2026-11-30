@@ -14,3 +14,15 @@ data/raw/
 *.log
 .ipynb_checkpoints/
 .pytest_cache/
+# Major revision: local evidence and checkpoints
+private_evidence/
+revision_results*/
+revision_cpu*/
+smoke_results*/
+major_audit/
+tox21_alt_runs_private/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tmp

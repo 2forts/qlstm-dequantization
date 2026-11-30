@@ -1,0 +1,25 @@
+{
+  "fits": 625,
+  "task_metrics": 5375,
+  "diagnostics": 170000,
+  "gradients": 3125,
+  "max_aggregate_error": 1.1102230246251565e-16,
+  "max_task_error": 1.1102230246251565e-16,
+  "old_prediction_diff_audit_error": 0.0,
+  "shared_files": 2625,
+  "shared_files_changed": 0,
+  "training_seconds": 596.3668306730008,
+  "environment": {
+    "device": "cuda",
+    "torch": "2.15.0+cu132",
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1",
+    "pandas": "3.1.1",
+    "python": "3.12.3",
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "cuda": "13.2",
+    "threads": 1,
+    "smoke": false,
+    "script_sha256": "a41f086339f59dd700c2feed21baeeeacd15c8df3fcde4c1b98fdab05557f247"
+  }
+}

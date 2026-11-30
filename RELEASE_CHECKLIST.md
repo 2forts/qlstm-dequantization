@@ -8,3 +8,6 @@
 - [ ] Run the tests and full reproduction in a separate environment, document deviations and update the audit.
 - [ ] Decide if/when to publish manuscript PDF/source; these are intentionally separate from the upload archive until authorship is complete.
 - [ ] Create a public release only after approval; archive the release in Zenodo, add the actual version DOI, and use that version in the manuscript availability statement.
+
+- [ ] Verify the major-revision aggregate snapshot, exact private input and prediction archive hashes, and the reproducible commands in `research/major_revision/README.md`. Preserve checkpoints privately.
+- [ ] Confirm the release is the one cited by the revised JCIM manuscript (including the five-seed study and alternative Tox21 split).

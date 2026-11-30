@@ -1,0 +1,27 @@
+{
+  "BACE": {
+    "sha256": "998a33e0c423b0b28e38481834603f16dfc5d4686774e40431597de2a87a6560",
+    "records": 1467,
+    "tasks": 1
+  },
+  "BBBP": {
+    "sha256": "a1cb73b999b58a4c2a1007b7ab9f436cc4a9a468db11859b7db306653a69a820",
+    "records": 1940,
+    "tasks": 1
+  },
+  "SIDER": {
+    "sha256": "b8c2a2bc10cbcd8d5d8d30dc9e2bc1625bc249aa60071d3190571dfbb5ea02bf",
+    "records": 1427,
+    "tasks": 27
+  },
+  "ClinTox": {
+    "sha256": "9d3bf98e8961c1d357d0e376d60388c7bf829f276421b745942e721c141120e9",
+    "records": 1414,
+    "tasks": 2
+  },
+  "Tox21": {
+    "sha256": "d6c50bfaf9f08d6bf01f73ee95af1673a5014007229372955c17abc651522490",
+    "records": 7701,
+    "tasks": 12
+  }
+}
