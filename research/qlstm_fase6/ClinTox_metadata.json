@@ -1,0 +1,37 @@
+{
+  "raw": 1484,
+  "invalid": 4,
+  "duplicate_rows": 46,
+  "conflicts": 41,
+  "removed_no_labels": 20,
+  "clean": 1414,
+  "scaffolds": 772,
+  "acyclic": 128,
+  "tasks": [
+    "FDA_APPROVED",
+    "CT_TOX"
+  ],
+  "positives": [
+    1340,
+    91
+  ],
+  "missing": [
+    0,
+    1
+  ],
+  "sha256": "7324a84a180ad9068d3847677c85d58e8432e82b3ae6ac95cf0e98b3a58d9697",
+  "components": 741,
+  "fold_sizes": [
+    283,
+    283,
+    283,
+    283,
+    282
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "rdkit": "2025.09.4",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5"
+  }
+}

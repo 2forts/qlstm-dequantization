@@ -1,0 +1,11 @@
+{
+  "no_cnot": 0.0,
+  "block2": 0.0,
+  "block4": 0.0,
+  "block8": 0.0,
+  "block16": 0.0,
+  "block32": 0.0,
+  "ring": 0.0,
+  "svm": 0.0,
+  "logistic": 0.0
+}

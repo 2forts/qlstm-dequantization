@@ -1,0 +1,27 @@
+{
+  "BACE": {
+    "file": "bace.csv",
+    "sha256": "f3fb9ce90bada3e2bd6148b0df13f8f8145a357bf87df0dd5b391ede974fc737",
+    "matches_preprocessing_metadata": true
+  },
+  "BBBP": {
+    "file": "BBBP.csv",
+    "sha256": "d07a38487aeac5cee5508413e468043ef3097451d2a112701c2d60be9ec6b662",
+    "matches_preprocessing_metadata": true
+  },
+  "SIDER": {
+    "file": "sider.csv.gz",
+    "sha256": "4cc7ccb20dded475853c583596e227116c222c6ca7dbb40159bdbe9ee3f099b9",
+    "matches_preprocessing_metadata": true
+  },
+  "ClinTox": {
+    "file": "clintox.csv.gz",
+    "sha256": "7324a84a180ad9068d3847677c85d58e8432e82b3ae6ac95cf0e98b3a58d9697",
+    "matches_preprocessing_metadata": true
+  },
+  "Tox21": {
+    "file": "tox21.csv.gz",
+    "sha256": "45d09792492ce049039dd24aa27b07fc79ce20c573187d4d90bcd178c0c0d360",
+    "matches_preprocessing_metadata": true
+  }
+}

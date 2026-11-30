@@ -1,0 +1,67 @@
+{
+  "raw": 7831,
+  "invalid": 8,
+  "duplicate_rows": 122,
+  "conflicts": 47,
+  "removed_no_labels": 0,
+  "clean": 7701,
+  "scaffolds": 2325,
+  "acyclic": 1747,
+  "tasks": [
+    "NR-AR",
+    "NR-AR-LBD",
+    "NR-AhR",
+    "NR-Aromatase",
+    "NR-ER",
+    "NR-ER-LBD",
+    "NR-PPAR-gamma",
+    "SR-ARE",
+    "SR-ATAD5",
+    "SR-HSE",
+    "SR-MMP",
+    "SR-p53"
+  ],
+  "positives": [
+    299,
+    230,
+    762,
+    295,
+    768,
+    338,
+    184,
+    935,
+    262,
+    368,
+    903,
+    419
+  ],
+  "missing": [
+    562,
+    1062,
+    1259,
+    1978,
+    1630,
+    871,
+    1352,
+    1948,
+    752,
+    1323,
+    1985,
+    1042
+  ],
+  "sha256": "45d09792492ce049039dd24aa27b07fc79ce20c573187d4d90bcd178c0c0d360",
+  "components": 2215,
+  "fold_sizes": [
+    1747,
+    1489,
+    1489,
+    1488,
+    1488
+  ],
+  "versions": {
+    "python": "3.13.5",
+    "rdkit": "2025.09.4",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5"
+  }
+}

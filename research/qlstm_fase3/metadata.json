@@ -1,0 +1,164 @@
+{
+  "datasets": {
+    "BACE": {
+      "raw": 1513,
+      "invalid": 0,
+      "duplicate_rows": 30,
+      "conflicts": 16,
+      "removed_no_labels": 16,
+      "clean": 1467,
+      "scaffolds": 670,
+      "acyclic": 5,
+      "tasks": [
+        "Class"
+      ],
+      "positives": [
+        667
+      ],
+      "missing": [
+        0
+      ],
+      "sha256": "f3fb9ce90bada3e2bd6148b0df13f8f8145a357bf87df0dd5b391ede974fc737"
+    },
+    "BBBP": {
+      "raw": 2050,
+      "invalid": 11,
+      "duplicate_rows": 86,
+      "conflicts": 13,
+      "removed_no_labels": 13,
+      "clean": 1940,
+      "scaffolds": 1017,
+      "acyclic": 95,
+      "tasks": [
+        "p_np"
+      ],
+      "positives": [
+        1481
+      ],
+      "missing": [
+        0
+      ],
+      "sha256": "d07a38487aeac5cee5508413e468043ef3097451d2a112701c2d60be9ec6b662"
+    },
+    "SIDER": {
+      "raw": 1427,
+      "invalid": 0,
+      "duplicate_rows": 0,
+      "conflicts": 0,
+      "removed_no_labels": 0,
+      "clean": 1427,
+      "scaffolds": 824,
+      "acyclic": 154,
+      "tasks": [
+        "Hepatobiliary disorders",
+        "Metabolism and nutrition disorders",
+        "Product issues",
+        "Eye disorders",
+        "Investigations",
+        "Musculoskeletal and connective tissue disorders",
+        "Gastrointestinal disorders",
+        "Social circumstances",
+        "Immune system disorders",
+        "Reproductive system and breast disorders",
+        "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+        "General disorders and administration site conditions",
+        "Endocrine disorders",
+        "Surgical and medical procedures",
+        "Vascular disorders",
+        "Blood and lymphatic system disorders",
+        "Skin and subcutaneous tissue disorders",
+        "Congenital, familial and genetic disorders",
+        "Infections and infestations",
+        "Respiratory, thoracic and mediastinal disorders",
+        "Psychiatric disorders",
+        "Renal and urinary disorders",
+        "Pregnancy, puerperium and perinatal conditions",
+        "Ear and labyrinth disorders",
+        "Cardiac disorders",
+        "Nervous system disorders",
+        "Injury, poisoning and procedural complications"
+      ],
+      "positives": [
+        743,
+        996,
+        22,
+        876,
+        1151,
+        997,
+        1298,
+        251,
+        1024,
+        727,
+        376,
+        1292,
+        323,
+        213,
+        1108,
+        885,
+        1318,
+        253,
+        1006,
+        1060,
+        1016,
+        911,
+        125,
+        659,
+        988,
+        1304,
+        946
+      ],
+      "missing": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "4cc7ccb20dded475853c583596e227116c222c6ca7dbb40159bdbe9ee3f099b9"
+    }
+  },
+  "widths": [
+    2,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "models": [
+    "ring",
+    "no_cnot",
+    "adaptive"
+  ],
+  "epochs": 80,
+  "optimizer": "RMSprop",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5"
+}
